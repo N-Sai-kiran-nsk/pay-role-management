@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pay Role Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Pay Role Management</h1>
+        <div class="form">
+        <label for="bill-amount">BILL AMOUNT(₹):</label>
+        <input type="number" id="bill-amount" placeholder="Enter bill amount" />
+        <label for="paid-amount">PAID AMOUNT(₹):</label>
+        <input type="number" id="paid-amount" placeholder="Enter amount paid" />
+        <button onclick="calculateChange()">Calculate Change</button>
+        </div>
+        <div class="message" id="message"></div>
+        <div id="change-table">
+        <h2>Return Change</h2>
+        <table>
+        <thead>
+          <tr>
+            <th>Note</th>
+            <th>Count</th>
+          </tr>
+        </thead>
+        <tbody id="notes-output"></tbody>
+        </table>
+        </div>
+    </div>
+  <script src="script.js"></script>
+</body>
+</html>
